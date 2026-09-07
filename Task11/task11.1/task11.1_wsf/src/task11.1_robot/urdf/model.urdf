@@ -1,0 +1,164 @@
+<robot name="xacro_first">
+  <link name= "base_link">
+     <visual>
+         <geometry>
+               <box size="1 0.7 0.4"/>
+         </geometry>
+          <origin rpy="0 0 0" xyz="0 0 0.235"/>
+          <material name ="white">
+              <color rgba ="1 1 1 1"/>
+         </material>
+     </visual> 
+       <collision>
+        <geometry>
+          <box size="1 0.7 0.4"/>
+        </geometry>
+     </collision>
+     <inertial>
+        <mass value="1"/>
+        <inertia ixx="0.0541667" ixy="0.0" ixz="0.0" iyy="0.0966667" iyz="0.0" izz="0.1241667"/>
+      </inertial>
+  </link>
+  <!--front left-->
+  <joint name="join1_W" type="continuous">
+   <parent link="base_link"/>
+   <child link="wheel1"/>
+   <axis xyz="0 1 0"/>
+    <origin xyz="0.4 0.35 0.035" rpy="-1.5708 0 0"/>
+  </joint>
+  <link name= "wheel1">
+     <visual>
+          <geometry>
+               <cylinder length="0.07" radius = "0.105"/>
+          </geometry>
+          <origin xyz="0 0 0" rpy="0 0 0"/>
+          <material name ="blue">
+             <color rgba ="0 0 0.8 1"/>
+          </material>
+      </visual> 
+       <collision>
+       <geometry>
+         <cylinder length="0.07" radius="0.0.105"/>
+      </geometry>
+      </collision>
+      <inertial>
+          <mass value="0.2"/>
+         <inertia ixx="0.000149" ixy="0.0" ixz="0.0" iyy="000149" iyz="0.0" izz="0.0001225"/>
+     </inertial>
+  </link>
+
+  <!--back left-->
+  <joint name="join2_W" type="continuous">
+    <parent link="base_link"/>
+    <child link="wheel2"/>
+    <axis xyz="0 1 0"/>
+    <origin xyz="-0.4 0.35 0.035" rpy="-1.5708 0 0"/>
+  </joint>
+  <link name= "wheel2">
+      <visual>
+         <geometry>
+               <cylinder length="0.07" radius = "0.105"/>
+          </geometry>
+          <origin xyz="0 0 0" rpy="0 0 0"/>
+         <material name ="blue">
+             <color rgba ="0 0 0.8 1"/>
+          </material>
+      </visual> 
+       <collision>
+       <geometry>
+          <cylinder length="0.07" radius="0.105"/>
+        </geometry>
+     </collision>
+      <inertial>
+        <mass value="0.2"/>
+         <inertia ixx="0.000149" ixy="0.0" ixz="0.0" iyy="000149" iyz="0.0" izz="0.0001225"/>
+      </inertial>
+  </link>
+
+<!--back right-->
+
+  <joint name="join3_W" type="continuous">
+   <parent link="base_link"/>
+   <child link="wheel3"/>
+   <axis xyz="0 1 0"/>
+   <origin xyz="-0.4 -0.35 0.035" rpy="-1.5708 0 0"/>
+  </joint>
+
+
+  <link name= "wheel3">
+     <visual>
+          <geometry>
+              <cylinder length="0.07" radius = "0.105"/>
+          </geometry>
+         <origin xyz="0 0 0" rpy="0 0 0"/>
+          <material name ="blue">
+              <color rgba ="0 0 0.8 1"/>
+         </material>
+     </visual> 
+        <collision>
+       <geometry>
+         <cylinder length="0.7" radius="0.105"/>
+        </geometry>
+      </collision>
+      <inertial>
+         <mass value="0.2"/>
+        <inertia ixx="0.000149" ixy="0.0" ixz="0.0" iyy="000149" iyz="0.0" izz="0.0001225"/>
+     </inertial>
+  </link>
+
+<!--front right-->
+
+  <joint name="join4_W" type="continuous">
+   <parent link="base_link"/>
+   <child link="wheel4"/>
+   <axis xyz="0 1 0"/>
+   <origin xyz=" 0.4 -0.35 0.035" rpy="-1.5708 0 0"/>
+  </joint>
+
+  <link name= "wheel4">
+      <visual>
+         <geometry>
+               <cylinder length="0.07" radius = "0.105"/>
+          </geometry>
+          <origin xyz="0 0 0" rpy="0 0 0"/>
+         <material name ="blue">
+             <color rgba="0 0 0.8 1"/>
+          </material>
+     </visual> 
+      <collision>
+        <geometry>
+          <cylinder length="0.7" radius="0.105"/>
+        </geometry>
+     </collision>
+     <inertial>
+          <mass value="0.2"/>
+          <inertia ixx="0.000149" ixy="0.0" ixz="0.0" iyy="000149" iyz="0.0" izz="0.0001225"/>
+     </inertial>
+  </link>
+            <!--camera--> 
+
+  <link name="camera">
+      <visual>
+          <geometry>
+           <box size=" 0.15 0.12 0.1"/>
+          </geometry>
+            <material name ="black">
+              <color rgba="0 0 0 1"/>
+          </material>
+      </visual>
+ </link>
+
+  <joint name = "camera_optical_joint" type="fixed">
+      <parent link ="camera"/>
+     <child link="camera_optical_link"/>
+     <origin xyz="0.53 0 0.235" rpy="-1.5708  0 -1.5708"/>
+  </joint>
+
+
+  <joint name = "camera_joint" type="fixed">
+      <parent link ="base_link"/>
+     <child link="camera"/>
+     <origin xyz="0.5 0 0.235" rpy="0 0 0"/>
+  </joint>
+<link name="camera_optical_link"/>
+</robot>
