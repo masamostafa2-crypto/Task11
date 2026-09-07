@@ -1,0 +1,6 @@
+[0.009s] Invoking command in '/home/masa/task11/Task11/task11.1/task11_1_wsf/build/task11': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/masa/task11/Task11/task11.1/task11_1_wsf/build/task11 -- -j8 -l8
+[0.015s] [0mCMake Error: The current CMakeCache.txt directory /home/masa/task11/Task11/task11.1/task11_1_wsf/build/task11/CMakeCache.txt is different than the directory /home/masa/task11/Task11/task11.1/task11.1_wsf/build/task11 where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+[0.022s] [0mCMake Error: The source directory "/home/masa/task11/Task11/task11.1/task11.1_wsf/src/task11.1_robot" does not exist.
+[0.022s] Specify --help for usage, or press the help button on the CMake GUI.[0m
+[0.023s] gmake: *** [Makefile:226: cmake_check_build_system] Error 1
+[0.025s] Invoked command in '/home/masa/task11/Task11/task11.1/task11_1_wsf/build/task11' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/masa/task11/Task11/task11.1/task11_1_wsf/build/task11 -- -j8 -l8

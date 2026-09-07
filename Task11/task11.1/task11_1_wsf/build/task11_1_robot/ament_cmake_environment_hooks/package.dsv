@@ -1,0 +1,4 @@
+source;share/task11_1_robot/local_setup.bash
+source;share/task11_1_robot/local_setup.dsv
+source;share/task11_1_robot/local_setup.sh
+source;share/task11_1_robot/local_setup.zsh
