@@ -1,0 +1,52 @@
+[0.009s] Invoking command in '/home/masa/task11/Task11/task11.1/task11.1_wsf/build/task11': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/masa/task11/Task11/task11.1/task11.1_wsf/src/task11.1_robot -DCMAKE_INSTALL_PREFIX=/home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11
+[0.152s] -- The C compiler identification is GNU 13.3.0
+[0.279s] -- The CXX compiler identification is GNU 13.3.0
+[0.295s] -- Detecting C compiler ABI info
+[0.397s] -- Detecting C compiler ABI info - done
+[0.405s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.405s] -- Detecting C compile features
+[0.406s] -- Detecting C compile features - done
+[0.415s] -- Detecting CXX compiler ABI info
+[0.491s] -- Detecting CXX compiler ABI info - done
+[0.498s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.498s] -- Detecting CXX compile features
+[0.498s] -- Detecting CXX compile features - done
+[0.516s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.637s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.730s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.812s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.812s] -- Configured 'flake8' exclude dirs and/or files: 
+[0.813s] -- Added test 'lint_cmake' to check CMake code style
+[0.813s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.814s] -- Added test 'xmllint' to check XML markup files
+[0.816s] -- Configuring done (0.8s)
+[0.818s] -- Generating done (0.0s)
+[0.820s] -- Build files have been written to: /home/masa/task11/Task11/task11.1/task11.1_wsf/build/task11
+[0.824s] Invoked command in '/home/masa/task11/Task11/task11.1/task11.1_wsf/build/task11' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/masa/task11/Task11/task11.1/task11.1_wsf/src/task11.1_robot -DCMAKE_INSTALL_PREFIX=/home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11
+[0.825s] Invoking command in '/home/masa/task11/Task11/task11.1/task11.1_wsf/build/task11': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/masa/task11/Task11/task11.1/task11.1_wsf/build/task11 -- -j8 -l8
+[0.851s] Invoked command in '/home/masa/task11/Task11/task11.1/task11.1_wsf/build/task11' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/masa/task11/Task11/task11.1/task11.1_wsf/build/task11 -- -j8 -l8
+[0.859s] Invoking command in '/home/masa/task11/Task11/task11.1/task11.1_wsf/build/task11': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/masa/task11/Task11/task11.1/task11.1_wsf/build/task11
+[0.865s] -- Install configuration: ""
+[0.865s] -- Installing: /home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11/share/task11/launch
+[0.865s] -- Installing: /home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11/share/task11/launch/display.launch.py
+[0.865s] -- Installing: /home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11/share/task11/urdf
+[0.865s] -- Installing: /home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11/share/task11/urdf/model.urdf
+[0.865s] -- Installing: /home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11/share/task11/urdf/model.urdf.xacro
+[0.865s] -- Installing: /home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11/share/task11/config
+[0.865s] -- Installing: /home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11/share/task11/config/bridge_config.yaml
+[0.865s] -- Installing: /home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11/share/ament_index/resource_index/package_run_dependencies/task11
+[0.865s] -- Installing: /home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11/share/ament_index/resource_index/parent_prefix_path/task11
+[0.865s] -- Installing: /home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11/share/task11/environment/ament_prefix_path.sh
+[0.866s] -- Installing: /home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11/share/task11/environment/ament_prefix_path.dsv
+[0.866s] -- Installing: /home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11/share/task11/environment/path.sh
+[0.866s] -- Installing: /home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11/share/task11/environment/path.dsv
+[0.866s] -- Installing: /home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11/share/task11/local_setup.bash
+[0.866s] -- Installing: /home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11/share/task11/local_setup.sh
+[0.866s] -- Installing: /home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11/share/task11/local_setup.zsh
+[0.866s] -- Installing: /home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11/share/task11/local_setup.dsv
+[0.866s] -- Installing: /home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11/share/task11/package.dsv
+[0.866s] -- Installing: /home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11/share/ament_index/resource_index/packages/task11
+[0.866s] -- Installing: /home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11/share/task11/cmake/task11Config.cmake
+[0.866s] -- Installing: /home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11/share/task11/cmake/task11Config-version.cmake
+[0.866s] -- Installing: /home/masa/task11/Task11/task11.1/task11.1_wsf/install/task11/share/task11/package.xml
+[0.868s] Invoked command in '/home/masa/task11/Task11/task11.1/task11.1_wsf/build/task11' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/masa/task11/Task11/task11.1/task11.1_wsf/build/task11

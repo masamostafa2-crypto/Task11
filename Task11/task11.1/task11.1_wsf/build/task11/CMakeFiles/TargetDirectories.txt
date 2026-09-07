@@ -1,0 +1,9 @@
+/home/masa/task11/Task11/task11.1/task11.1_wsf/build/task11/CMakeFiles/uninstall.dir
+/home/masa/task11/Task11/task11.1/task11.1_wsf/build/task11/CMakeFiles/task11_uninstall.dir
+/home/masa/task11/Task11/task11.1/task11.1_wsf/build/task11/CMakeFiles/test.dir
+/home/masa/task11/Task11/task11.1/task11.1_wsf/build/task11/CMakeFiles/edit_cache.dir
+/home/masa/task11/Task11/task11.1/task11.1_wsf/build/task11/CMakeFiles/rebuild_cache.dir
+/home/masa/task11/Task11/task11.1/task11.1_wsf/build/task11/CMakeFiles/list_install_components.dir
+/home/masa/task11/Task11/task11.1/task11.1_wsf/build/task11/CMakeFiles/install.dir
+/home/masa/task11/Task11/task11.1/task11.1_wsf/build/task11/CMakeFiles/install/local.dir
+/home/masa/task11/Task11/task11.1/task11.1_wsf/build/task11/CMakeFiles/install/strip.dir
