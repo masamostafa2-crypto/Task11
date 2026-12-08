@@ -20,8 +20,7 @@ def generate_launch_description():
     robot_description_content = ParameterValue(
         Command(['xacro ', urdf_path]), value_type=str
     )   
-    use_sim_time = LaunchConfiguration('use_sim_time'
-    )
+    use_sim_time = LaunchConfiguration('use_sim_time')
     
     params = {
         'robot_description': robot_description_content,
